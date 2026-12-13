@@ -8,3 +8,5 @@ __pycache__/
 .venv/
 venv/
 DATA/users.txt
+practice/
+DATA/app.db
